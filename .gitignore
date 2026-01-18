@@ -1,0 +1,3 @@
+# Ignore Display Windows, Simulation datasets
+*.dpl
+*.dat.ngspice
